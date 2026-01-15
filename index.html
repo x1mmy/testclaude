@@ -1,0 +1,1848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium event entertainment in Sydney. Unforgettable DJs, performers, and entertainment for weddings, corporate events, and private celebrations. 500+ events, 98% 5-star reviews.">
+    <title>Prestige Event Collective | Premium Event Entertainment Sydney</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EventPlanner",
+      "name": "Prestige Event Collective",
+      "description": "Premium event entertainment services",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sydney",
+        "addressCountry": "AU"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "500"
+      }
+    }
+    </script>
+
+    <style>
+        /* ========================================
+           CSS RESET & BASE STYLES
+        ======================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #1A1A1A;
+            background-color: #FAFAFA;
+            overflow-x: hidden;
+        }
+
+        /* ========================================
+           TYPOGRAPHY SYSTEM
+        ======================================== */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero-title {
+            font-size: 40px;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        h2 {
+            font-size: 26px;
+        }
+
+        h3 {
+            font-size: 22px;
+            font-weight: 600;
+            line-height: 1.25;
+        }
+
+        .body-large {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .small-text {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-title {
+                font-size: 64px;
+            }
+
+            h1 {
+                font-size: 48px;
+            }
+
+            h2 {
+                font-size: 36px;
+            }
+
+            h3 {
+                font-size: 28px;
+            }
+
+            .body-large {
+                font-size: 20px;
+            }
+
+            .small-text {
+                font-size: 16px;
+            }
+        }
+
+        /* ========================================
+           COLOR SYSTEM
+        ======================================== */
+        :root {
+            --primary-black: #0D0D0D;
+            --charcoal: #1A1A1A;
+            --slate: #404040;
+            --warm-grey: #737373;
+            --light-grey: #D4D4D4;
+            --pearl: #F5F5F5;
+            --off-white: #FAFAFA;
+            --prestige-gold: #D4AF37;
+            --champagne: #F7E7CE;
+            --deep-navy: #1C2541;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --error: #EF4444;
+        }
+
+        /* ========================================
+           BUTTON STYLES
+        ======================================== */
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.2;
+            text-decoration: none;
+            text-align: center;
+            cursor: pointer;
+            border: none;
+            transition: all 300ms cubic-bezier(0.4, 0.0, 0.2, 1);
+            min-width: 44px;
+            min-height: 44px;
+        }
+
+        .btn-primary {
+            background: var(--prestige-gold);
+            color: var(--charcoal);
+        }
+
+        .btn-primary:hover {
+            background: #C19A28;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+            box-shadow: inset 0 2px 4px rgba(13, 13, 13, 0.1);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--charcoal);
+            border: 2px solid var(--charcoal);
+            padding: 14px 30px;
+        }
+
+        .btn-secondary:hover {
+            background: var(--charcoal);
+            color: var(--off-white);
+        }
+
+        .btn-secondary-light {
+            background: transparent;
+            color: var(--off-white);
+            border: 2px solid var(--off-white);
+            padding: 14px 30px;
+        }
+
+        .btn-secondary-light:hover {
+            background: var(--off-white);
+            color: var(--charcoal);
+        }
+
+        @media (min-width: 1024px) {
+            .btn {
+                font-size: 18px;
+            }
+        }
+
+        /* ========================================
+           LAYOUT & SPACING (8px Grid)
+        ======================================== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .container-text {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .container-wide {
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 64px 0;
+        }
+
+        @media (min-width: 768px) {
+            section {
+                padding: 80px 0;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            section {
+                padding: 96px 0;
+            }
+        }
+
+        /* ========================================
+           HERO SECTION
+        ======================================== */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--off-white);
+            overflow: hidden;
+        }
+
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                135deg,
+                rgba(13, 13, 13, 0.7) 0%,
+                rgba(26, 26, 26, 0.5) 50%,
+                rgba(64, 64, 64, 0.3) 100%
+            );
+            z-index: 2;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            padding: 32px;
+            max-width: 900px;
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            margin: 24px 0 32px;
+            color: var(--pearl);
+            font-weight: 400;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .trust-badges {
+            display: flex;
+            gap: 32px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 48px;
+            font-size: 14px;
+            color: var(--light-grey);
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .trust-badge-icon {
+            color: var(--prestige-gold);
+            font-size: 20px;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-subtitle {
+                font-size: 20px;
+                margin: 32px 0 48px;
+            }
+        }
+
+        /* ========================================
+           SOCIAL PROOF STRIP
+        ======================================== */
+        .social-proof {
+            background: var(--pearl);
+            padding: 32px 0;
+            box-shadow: 0 2px 8px rgba(13, 13, 13, 0.08);
+        }
+
+        .social-proof-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+        }
+
+        .rating-display {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .stars {
+            color: var(--prestige-gold);
+            font-size: 24px;
+            letter-spacing: 4px;
+        }
+
+        .rating-text {
+            font-weight: 600;
+            color: var(--charcoal);
+        }
+
+        .review-count {
+            color: var(--warm-grey);
+            font-size: 14px;
+        }
+
+        /* ========================================
+           SERVICES SECTION
+        ======================================== */
+        .services {
+            background: var(--off-white);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .section-subtitle {
+            color: var(--warm-grey);
+            margin-top: 16px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 32px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            background: linear-gradient(180deg, #FAFAFA 0%, #F5F5F5 100%);
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 2px 8px rgba(13, 13, 13, 0.08);
+            transition: all 300ms cubic-bezier(0.4, 0.0, 0.2, 1);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--prestige-gold);
+            transform: scaleX(0);
+            transition: transform 300ms cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(13, 13, 13, 0.12);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--champagne);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            font-size: 32px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 16px;
+            color: var(--charcoal);
+        }
+
+        .service-card p {
+            color: var(--warm-grey);
+            margin-bottom: 24px;
+        }
+
+        .service-stats {
+            display: flex;
+            gap: 16px;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid var(--light-grey);
+        }
+
+        .stat {
+            font-size: 14px;
+        }
+
+        .stat-value {
+            font-weight: 600;
+            color: var(--prestige-gold);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--prestige-gold);
+            color: var(--charcoal);
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        /* ========================================
+           WHY CHOOSE SECTION
+        ======================================== */
+        .why-choose {
+            background: var(--pearl);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            margin-top: 64px;
+        }
+
+        @media (min-width: 768px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 48px 64px;
+            }
+        }
+
+        .feature {
+            display: flex;
+            gap: 24px;
+        }
+
+        .feature-icon {
+            flex-shrink: 0;
+            width: 56px;
+            height: 56px;
+            background: var(--prestige-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: var(--charcoal);
+        }
+
+        .feature-content h3 {
+            margin-bottom: 12px;
+        }
+
+        .feature-content p {
+            color: var(--warm-grey);
+        }
+
+        /* ========================================
+           PROCESS TIMELINE
+        ======================================== */
+        .process-timeline {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            margin-top: 64px;
+            position: relative;
+        }
+
+        @media (min-width: 768px) {
+            .process-timeline {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 24px;
+            }
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 48px;
+            height: 48px;
+            background: var(--prestige-gold);
+            color: var(--charcoal);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 20px;
+            margin: 0 auto 16px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .process-step h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .process-step p {
+            font-size: 14px;
+            color: var(--warm-grey);
+        }
+
+        /* ========================================
+           CALENDAR SECTION
+        ======================================== */
+        .calendar-section {
+            background: var(--off-white);
+        }
+
+        .calendar-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 8px 24px rgba(13, 13, 13, 0.12);
+        }
+
+        .calendar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+
+        .calendar-month {
+            font-size: 24px;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .calendar-nav {
+            display: flex;
+            gap: 16px;
+        }
+
+        .calendar-nav button {
+            background: var(--pearl);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: all 150ms ease;
+        }
+
+        .calendar-nav button:hover {
+            background: var(--light-grey);
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 8px;
+        }
+
+        .calendar-day {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 150ms ease;
+        }
+
+        .calendar-day.header {
+            font-weight: 600;
+            color: var(--warm-grey);
+            cursor: default;
+            font-size: 12px;
+        }
+
+        .calendar-day.available {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+        }
+
+        .calendar-day.available:hover {
+            background: rgba(16, 185, 129, 0.2);
+        }
+
+        .calendar-day.limited {
+            background: rgba(245, 158, 11, 0.1);
+            color: var(--warning);
+        }
+
+        .calendar-day.booked {
+            background: var(--pearl);
+            color: var(--warm-grey);
+            cursor: not-allowed;
+        }
+
+        .calendar-day.empty {
+            cursor: default;
+        }
+
+        .calendar-legend {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        .legend-dot {
+            width: 16px;
+            height: 16px;
+            border-radius: 4px;
+        }
+
+        .legend-dot.available {
+            background: rgba(16, 185, 129, 0.2);
+        }
+
+        .legend-dot.limited {
+            background: rgba(245, 158, 11, 0.2);
+        }
+
+        .legend-dot.booked {
+            background: var(--pearl);
+        }
+
+        .urgency-message {
+            text-align: center;
+            margin-top: 32px;
+            padding: 16px;
+            background: var(--champagne);
+            border-radius: 8px;
+            color: var(--charcoal);
+            font-weight: 500;
+        }
+
+        /* ========================================
+           PORTFOLIO SECTION
+        ======================================== */
+        .portfolio {
+            background: var(--pearl);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        @media (min-width: 768px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(13, 13, 13, 0.08);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 500ms cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(13, 13, 13, 0.8), transparent);
+            padding: 24px;
+            color: white;
+            transform: translateY(100%);
+            transition: transform 300ms cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            transform: translateY(0);
+        }
+
+        .portfolio-overlay h4 {
+            font-size: 18px;
+            margin-bottom: 4px;
+        }
+
+        .portfolio-overlay p {
+            font-size: 14px;
+            color: var(--light-grey);
+        }
+
+        /* ========================================
+           TESTIMONIALS SECTION
+        ======================================== */
+        .testimonials {
+            background: var(--off-white);
+        }
+
+        .testimonials-carousel {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 48px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(13, 13, 13, 0.12);
+            text-align: center;
+        }
+
+        .testimonial-quote {
+            font-size: 20px;
+            line-height: 1.6;
+            color: var(--charcoal);
+            margin-bottom: 32px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .author-image {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .author-info p {
+            font-size: 14px;
+            color: var(--warm-grey);
+        }
+
+        .testimonial-stars {
+            color: var(--prestige-gold);
+            font-size: 18px;
+            letter-spacing: 4px;
+            margin-bottom: 24px;
+        }
+
+        /* ========================================
+           FAQ SECTION
+        ======================================== */
+        .faq {
+            background: var(--pearl);
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(13, 13, 13, 0.08);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 24px;
+            background: none;
+            border: none;
+            text-align: left;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--charcoal);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 150ms ease;
+        }
+
+        .faq-question:hover {
+            color: var(--prestige-gold);
+        }
+
+        .faq-icon {
+            flex-shrink: 0;
+            font-size: 24px;
+            transition: transform 300ms cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 300ms cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 24px 24px;
+            color: var(--warm-grey);
+            line-height: 1.6;
+        }
+
+        /* ========================================
+           CONTACT SECTION
+        ======================================== */
+        .contact {
+            background: var(--off-white);
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--charcoal);
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 16px;
+            border: 2px solid var(--light-grey);
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            color: var(--charcoal);
+            transition: all 150ms ease;
+            background: white;
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--prestige-gold);
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.1);
+        }
+
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        @media (min-width: 768px) {
+            .form-row {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .form-submit {
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .form-note {
+            margin-top: 24px;
+            text-align: center;
+            color: var(--warm-grey);
+            font-size: 14px;
+        }
+
+        .security-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 16px;
+            color: var(--success);
+            font-size: 14px;
+        }
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+        .footer {
+            background: var(--primary-black);
+            color: var(--pearl);
+            padding: 64px 0 32px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-content {
+                grid-template-columns: 2fr 1fr 1fr;
+            }
+        }
+
+        .footer-brand h3 {
+            color: var(--prestige-gold);
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            color: var(--warm-grey);
+            margin-bottom: 24px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: var(--slate);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--pearl);
+            text-decoration: none;
+            transition: all 150ms ease;
+        }
+
+        .social-link:hover {
+            background: var(--prestige-gold);
+            color: var(--charcoal);
+        }
+
+        .footer-links h4 {
+            color: var(--pearl);
+            font-size: 16px;
+            margin-bottom: 16px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--warm-grey);
+            text-decoration: none;
+            transition: color 150ms ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--prestige-gold);
+        }
+
+        .footer-bottom {
+            padding-top: 32px;
+            border-top: 1px solid var(--slate);
+            text-align: center;
+            color: var(--warm-grey);
+            font-size: 14px;
+        }
+
+        /* ========================================
+           ANIMATIONS
+        ======================================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 500ms cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        /* ========================================
+           ACCESSIBILITY
+        ======================================== */
+        .btn:focus,
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus,
+        .faq-question:focus {
+            outline: 2px solid var(--prestige-gold);
+            outline-offset: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* ========================================
+           UTILITY CLASSES
+        ======================================== */
+        .text-center {
+            text-align: center;
+        }
+
+        .mt-24 {
+            margin-top: 24px;
+        }
+
+        .mt-32 {
+            margin-top: 32px;
+        }
+
+        .mt-48 {
+            margin-top: 48px;
+        }
+
+        .mb-16 {
+            margin-bottom: 16px;
+        }
+
+        .mb-24 {
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========================================
+         HERO SECTION
+    ======================================== -->
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Crect fill='%230D0D0D' width='1920' height='1080'/%3E%3C/svg%3E">
+            <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <h1 class="hero-title">Unforgettable Entertainment.<br>Effortless Booking.</h1>
+            <p class="hero-subtitle body-large">Premium performers who keep your guests dancing all night</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Check Availability</a>
+                <a href="#portfolio" class="btn btn-secondary-light">View Performances</a>
+            </div>
+            <div class="trust-badges">
+                <div class="trust-badge">
+                    <span class="trust-badge-icon">✓</span>
+                    <span>500+ Events</span>
+                </div>
+                <div class="trust-badge">
+                    <span class="trust-badge-icon">★</span>
+                    <span>98% 5-Star Reviews</span>
+                </div>
+                <div class="trust-badge">
+                    <span class="trust-badge-icon">♦</span>
+                    <span>Featured in Sydney Events Magazine</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SOCIAL PROOF STRIP
+    ======================================== -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="social-proof-content">
+                <div class="rating-display">
+                    <div class="stars">★★★★★</div>
+                    <div>
+                        <div class="rating-text">4.9 out of 5</div>
+                        <div class="review-count">Based on 500+ Google Reviews</div>
+                    </div>
+                </div>
+                <div class="small-text" style="max-width: 500px; font-style: italic;">
+                    "Best DJ we've ever had! The dance floor was packed all night. Worth every penny!" - Sarah & Michael
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICES SECTION
+    ======================================== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Premium Entertainment for Every Occasion</h2>
+                <p class="section-subtitle body-large">Professional performers who elevate your celebration</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="badge">Most Popular</span>
+                    <div class="service-icon">💍</div>
+                    <h3>Wedding Entertainment</h3>
+                    <p>From ceremony to last dance, we create the perfect soundtrack for your special day with seamless transitions and expert MC services.</p>
+                    <div class="service-stats">
+                        <div class="stat">
+                            <span class="stat-value">300+</span> Weddings
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">5.0★</span> Rating
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Corporate Events</h3>
+                    <p>Sophisticated entertainment for company celebrations, product launches, and networking events that reflect your brand excellence.</p>
+                    <div class="service-stats">
+                        <div class="stat">
+                            <span class="stat-value">150+</span> Events
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">4.9★</span> Rating
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Private Celebrations</h3>
+                    <p>Milestone birthdays, anniversaries, and special occasions deserve unforgettable entertainment tailored to your vision.</p>
+                    <div class="service-stats">
+                        <div class="stat">
+                            <span class="stat-value">200+</span> Parties
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">4.9★</span> Rating
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         WHY CHOOSE PRESTIGE
+    ======================================== -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Prestige Event Collective</h2>
+                <p class="section-subtitle body-large">Professional excellence in every detail</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🎵</div>
+                    <div class="feature-content">
+                        <h3>Premium Performers</h3>
+                        <p>Hand-selected DJs and entertainers with 10+ years experience and professional-grade equipment ensuring flawless audio quality.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">📅</div>
+                    <div class="feature-content">
+                        <h3>Stress-Free Booking</h3>
+                        <p>Simple online calendar, instant availability, transparent pricing, and responsive communication every step of the way.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <div class="feature-content">
+                        <h3>Tailored Experiences</h3>
+                        <p>Customized playlists, special song requests, and entertainment that perfectly matches your event's unique atmosphere.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <div class="feature-content">
+                        <h3>Reliability Guaranteed</h3>
+                        <p>Backup equipment on-site, professional liability insurance, and our 100% show-up guarantee for complete peace of mind.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="text-center mt-48 mb-24">Our Simple Process</h3>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4>Inquiry</h4>
+                    <p>Submit your event details and check date availability</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4>Quote</h4>
+                    <p>Receive personalized proposal within 24 hours</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4>Deposit</h4>
+                    <p>Secure your date with simple online payment</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h4>Event Day</h4>
+                    <p>Relax while we deliver unforgettable entertainment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         AVAILABILITY CALENDAR
+    ======================================== -->
+    <section class="calendar-section" id="availability">
+        <div class="container">
+            <div class="section-header">
+                <h2>Check Availability</h2>
+                <p class="section-subtitle body-large">See available dates and book your perfect entertainment</p>
+            </div>
+
+            <div class="calendar-container">
+                <div class="calendar-header">
+                    <div class="calendar-month">January 2026</div>
+                    <div class="calendar-nav">
+                        <button aria-label="Previous month">←</button>
+                        <button aria-label="Next month">→</button>
+                    </div>
+                </div>
+
+                <div class="calendar-grid">
+                    <div class="calendar-day header">Sun</div>
+                    <div class="calendar-day header">Mon</div>
+                    <div class="calendar-day header">Tue</div>
+                    <div class="calendar-day header">Wed</div>
+                    <div class="calendar-day header">Thu</div>
+                    <div class="calendar-day header">Fri</div>
+                    <div class="calendar-day header">Sat</div>
+
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day available">1</div>
+                    <div class="calendar-day available">2</div>
+                    <div class="calendar-day booked">3</div>
+                    <div class="calendar-day available">4</div>
+
+                    <div class="calendar-day available">5</div>
+                    <div class="calendar-day available">6</div>
+                    <div class="calendar-day available">7</div>
+                    <div class="calendar-day available">8</div>
+                    <div class="calendar-day available">9</div>
+                    <div class="calendar-day booked">10</div>
+                    <div class="calendar-day limited">11</div>
+
+                    <div class="calendar-day available">12</div>
+                    <div class="calendar-day available">13</div>
+                    <div class="calendar-day available">14</div>
+                    <div class="calendar-day available">15</div>
+                    <div class="calendar-day available">16</div>
+                    <div class="calendar-day booked">17</div>
+                    <div class="calendar-day limited">18</div>
+
+                    <div class="calendar-day available">19</div>
+                    <div class="calendar-day available">20</div>
+                    <div class="calendar-day available">21</div>
+                    <div class="calendar-day available">22</div>
+                    <div class="calendar-day available">23</div>
+                    <div class="calendar-day booked">24</div>
+                    <div class="calendar-day limited">25</div>
+
+                    <div class="calendar-day available">26</div>
+                    <div class="calendar-day available">27</div>
+                    <div class="calendar-day available">28</div>
+                    <div class="calendar-day available">29</div>
+                    <div class="calendar-day available">30</div>
+                    <div class="calendar-day booked">31</div>
+                    <div class="calendar-day empty"></div>
+                </div>
+
+                <div class="calendar-legend">
+                    <div class="legend-item">
+                        <div class="legend-dot available"></div>
+                        <span>Available</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot limited"></div>
+                        <span>Limited Availability</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot booked"></div>
+                        <span>Booked</span>
+                    </div>
+                </div>
+
+                <div class="urgency-message">
+                    ⚡ Popular Saturday dates book 6+ months ahead — Secure your date today
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PORTFOLIO / FEATURED EVENTS
+    ======================================== -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Events</h2>
+                <p class="section-subtitle body-large">See us in action at unforgettable celebrations</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23F5F5F5' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' fill='%23737373'%3EWedding Reception%3C/text%3E%3C/svg%3E" alt="Wedding Reception at Pier One Sydney">
+                    <div class="portfolio-overlay">
+                        <h4>Sarah & Michael's Wedding</h4>
+                        <p>Pier One Sydney • December 2025</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23E5E5E5' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' fill='%23737373'%3ECorporate Gala%3C/text%3E%3C/svg%3E" alt="Corporate Gala Event">
+                    <div class="portfolio-overlay">
+                        <h4>Tech Corp Annual Gala</h4>
+                        <p>The Ivy Ballroom • November 2025</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23D4D4D4' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' fill='%23737373'%3E50th Birthday%3C/text%3E%3C/svg%3E" alt="50th Birthday Celebration">
+                    <div class="portfolio-overlay">
+                        <h4>David's 50th Birthday</h4>
+                        <p>Private Waterfront Venue • October 2025</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23F5F5F5' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' fill='%23737373'%3EEngagement Party%3C/text%3E%3C/svg%3E" alt="Engagement Party">
+                    <div class="portfolio-overlay">
+                        <h4>Emma & James' Engagement</h4>
+                        <p>Watsons Bay Hotel • September 2025</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23E5E5E5' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' fill='%23737373'%3EProduct Launch%3C/text%3E%3C/svg%3E" alt="Product Launch Event">
+                    <div class="portfolio-overlay">
+                        <h4>Luxury Brand Product Launch</h4>
+                        <p>Museum of Contemporary Art • August 2025</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23D4D4D4' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' fill='%23737373'%3EWedding Celebration%3C/text%3E%3C/svg%3E" alt="Garden Wedding">
+                    <div class="portfolio-overlay">
+                        <h4>Lisa & Tom's Garden Wedding</h4>
+                        <p>Gunners' Barracks • July 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TESTIMONIALS
+    ======================================== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+                <p class="section-subtitle body-large">Real reviews from real celebrations</p>
+            </div>
+
+            <div class="testimonials-carousel">
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-quote">"Absolutely phenomenal! Our DJ read the room perfectly and kept everyone dancing until the very last song. The dance floor was packed all night. We received so many compliments from our guests. Worth every single penny!"</p>
+                    <div class="testimonial-author">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle fill='%23D4AF37' cx='50' cy='50' r='50'/%3E%3C/svg%3E" alt="Sarah M" class="author-image">
+                        <div class="author-info">
+                            <h4>Sarah & Michael Peterson</h4>
+                            <p>Wedding Reception • Pier One Sydney</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-48">
+                <a href="#contact" class="btn btn-primary">Book Your Event</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FAQ SECTION
+    ======================================== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-subtitle body-large">Everything you need to know about booking with us</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What if my performer cancels or can't make it?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We have a network of professional backup performers and a 100% show-up guarantee. In the extremely rare case of illness or emergency, we'll provide an equally qualified replacement at no extra cost. We've never missed an event in our 10+ year history.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do you handle equipment and setup?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We bring professional-grade sound systems, lighting, and all necessary equipment. Setup typically takes 1-2 hours and we coordinate directly with your venue. We also bring backup equipment to every event for complete peace of mind.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What's included in your pricing?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our packages include professional DJ/performer, premium sound and lighting equipment, setup and breakdown, unlimited song requests, MC services, and pre-event planning consultation. Custom lighting, photo booths, and extended hours are available as add-ons.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can we request specific songs or create a playlist?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Absolutely! We encourage you to share must-play songs, do-not-play lists, and preferred genres. We'll work with you to create the perfect atmosphere while also reading the crowd and keeping the energy high throughout your event.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How far in advance should we book?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We recommend booking 6-12 months in advance for weddings, especially for Saturday dates during peak season (September-May). Corporate and private events can often be accommodated with 3-6 months notice. Check our calendar for current availability.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do you have liability insurance?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, we carry comprehensive public liability insurance up to $20 million and can provide certificates of currency to your venue. We're fully licensed and comply with all venue requirements.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT FORM
+    ======================================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Create Something Unforgettable</h2>
+                <p class="section-subtitle body-large">Get your no-obligation quote within 24 hours</p>
+            </div>
+
+            <div class="contact-container">
+                <form id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="event-date" class="form-label">Event Date *</label>
+                            <input type="date" id="event-date" name="event-date" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-type" class="form-label">Event Type *</label>
+                        <select id="event-type" name="event-type" class="form-select" required>
+                            <option value="">Select event type...</option>
+                            <option value="wedding">Wedding</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="birthday">Birthday Party</option>
+                            <option value="anniversary">Anniversary</option>
+                            <option value="engagement">Engagement Party</option>
+                            <option value="other">Other Celebration</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guest-count" class="form-label">Expected Guest Count</label>
+                            <input type="number" id="guest-count" name="guest-count" class="form-input" placeholder="e.g., 150">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget" class="form-label">Budget Range</label>
+                            <select id="budget" name="budget" class="form-select">
+                                <option value="">Select budget range...</option>
+                                <option value="2000-3000">$2,000 - $3,000</option>
+                                <option value="3000-5000">$3,000 - $5,000</option>
+                                <option value="5000-8000">$5,000 - $8,000</option>
+                                <option value="8000+">$8,000+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="venue" class="form-label">Venue Location</label>
+                        <input type="text" id="venue" name="venue" class="form-input" placeholder="e.g., Pier One Sydney">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Special Requests or Questions</label>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Tell us about your vision, special requirements, or any questions you have..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit">Get Your Free Quote</button>
+
+                    <p class="form-note">
+                        We'll respond within 24 hours. No obligation, no pressure—just expert advice for your perfect event.
+                        <br>
+                        <span class="security-badge">
+                            🔒 Your information is secure and never shared
+                        </span>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Prestige Event Collective</h3>
+                    <p>Premium event entertainment that creates unforgettable memories. Servicing Sydney and surrounding areas since 2015.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="YouTube">▶</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Sydney, NSW, Australia</li>
+                        <li><a href="tel:+61412345678">+61 412 345 678</a></li>
+                        <li><a href="mailto:info@prestigeevents.com.au">info@prestigeevents.com.au</a></li>
+                        <li style="margin-top: 16px;">Mon-Fri: 9am-6pm<br>Sat-Sun: By appointment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Prestige Event Collective. All rights reserved. | <a href="#" style="color: var(--warm-grey); text-decoration: none;">Privacy Policy</a> | <a href="#" style="color: var(--warm-grey); text-decoration: none;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ======================================== -->
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                const isActive = faqItem.classList.contains('active');
+
+                // Close all FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                    button.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission (placeholder - integrate with your backend)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+
+            // Here you would send to your backend
+            console.log('Form submitted:', data);
+
+            // Show success message (replace with your actual success handling)
+            alert('Thank you for your inquiry! We\'ll respond within 24 hours.');
+            this.reset();
+        });
+
+        // Calendar interaction (placeholder - make dates clickable)
+        document.querySelectorAll('.calendar-day.available, .calendar-day.limited').forEach(day => {
+            day.addEventListener('click', function() {
+                const date = this.textContent;
+                const month = document.querySelector('.calendar-month').textContent;
+
+                // Scroll to contact form
+                document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+
+                // Optionally pre-fill date in form
+                console.log(`Selected date: ${month} ${date}`);
+            });
+        });
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe sections for scroll animations
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 500ms cubic-bezier(0.4, 0.0, 0.2, 1), transform 500ms cubic-bezier(0.4, 0.0, 0.2, 1)';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
